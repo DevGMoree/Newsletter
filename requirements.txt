@@ -1,0 +1,6 @@
+telethon
+rich
+pyfiglet
+aiohttp
+PySocks
+tqdm
